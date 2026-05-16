@@ -1,0 +1,8 @@
+{
+  "name": "Procleans & Services",
+  "description": "Professional cleaning services for offices, homes, and commercial spaces in Cameroon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
